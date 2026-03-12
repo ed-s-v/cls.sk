@@ -1,0 +1,9 @@
+payload:
+  - DOMAIN-SUFFIX,cn
+  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-SUFFIX,qq.com
+  - DOMAIN-SUFFIX,weibo.com
+  - DOMAIN-SUFFIX,taobao.com
+  - DOMAIN-SUFFIX,tmall.com
+  - DOMAIN-SUFFIX,jd.com
+  - DOMAIN-SUFFIX,bilibili.com
