@@ -1,0 +1,32 @@
+payload:
+  # Google Ads
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,adservice.google.com
+
+  # Facebook Ads
+  - DOMAIN-SUFFIX,facebookads.com
+  - DOMAIN-SUFFIX,ads.facebook.com
+
+  # Yahoo Ads
+  - DOMAIN-SUFFIX,ads.yahoo.com
+  - DOMAIN-SUFFIX,gemini.yahoo.com
+
+  # Common Ad Servers
+  - DOMAIN-SUFFIX,adnxs.com
+  - DOMAIN-SUFFIX,adsystem.com
+  - DOMAIN-SUFFIX,adsrvr.org
+  - DOMAIN-SUFFIX,advertising.com
+  - DOMAIN-SUFFIX,adform.net
+
+  # Tracking
+  - DOMAIN-SUFFIX,scorecardresearch.com
+  - DOMAIN-SUFFIX,quantserve.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,google-analytics.com
+
+  # App Tracking
+  - DOMAIN-SUFFIX,appsflyer.com
+  - DOMAIN-SUFFIX,adjust.com
+  - DOMAIN-SUFFIX,branch.io
